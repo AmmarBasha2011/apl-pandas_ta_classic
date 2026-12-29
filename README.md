@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة pandas_ta_classic للغة APL
 
 مكتبة pandas_ta_classic للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pandas_ta_classic`.
